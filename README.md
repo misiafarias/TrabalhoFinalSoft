@@ -1,4 +1,4 @@
-# SCOV — Sistema de Controle Operacional de Voos
+## Sistema de Controle Operacional de Voos
 
 Trabalho final desenvolvido em **TypeScript**, modelando o domínio de controle operacional de um aeroporto. O sistema abrange o cadastro e acompanhamento de voos, gestão de usuários, alocação de portões e pistas, e geração de relatórios.
 
